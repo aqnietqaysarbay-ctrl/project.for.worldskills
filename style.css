@@ -1,0 +1,287 @@
+body {
+  margin: 0;
+  background-color: #f6f4ed;
+}
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+header {
+  display: flex;
+  flex-direction: row;
+  background-color: none;
+  justify-content: center;
+  gap: 170px;
+  padding-top: 20px;
+}
+.menu {
+  display: flex;
+  flex-direction: row;
+  gap: 60px;
+}
+.menu p {
+  font-family: sans-serif;
+  color: rgb(77, 77, 77);
+  font-weight: 100;
+  font-size: 13px;
+}
+.page1center {
+  display: flex;
+  flex-direction: row;
+  justify-content: end;
+  align-items: center;
+  gap: 90px;
+  background-image: url(Ellipse\ 2.png);
+  background-repeat: no-repeat;
+  background-position: center right;
+}
+.page1 {
+  background-image: url(Ellipse\ 1.png);
+  background-repeat: no-repeat;
+}
+.page2cards {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+.card {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  width: 500px;
+  height: 90px;
+  gap: 10px;
+  padding: 10px;
+  border-radius: 10px;
+}
+.page2 {
+  display: flex;
+  justify-content: center;
+  gap: 230px;
+}
+.page2pin {
+  background-image: url(Ellipse\ 3.png);
+  background-repeat: no-repeat;
+  background-position: top center;
+  background-size: 440px;
+  margin-top: 70px;
+}
+.center {
+  display: flex;
+  flex-direction: column;
+}
+.firsttrainer {
+  background-color: rgba(255, 0, 81, 0.169);
+  width: 280px;
+  height: 180px;
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  gap: 10px;
+  padding-bottom: 15px;
+}
+.page3 {
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 80px;
+  padding-top: 50px;
+}
+.firsttrainer {
+  margin-top: 150px;
+}
+.trainers {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 60px;
+}
+.page4 {
+  margin-top: 160px;
+  background-image: url(Rectangle\ 4\ copy.png);
+  background-repeat: no-repeat;
+  background-size: 100%;
+  display: flex;
+  flex-direction: row;
+  color: white;
+}
+.page4text {
+  display: flex;
+  flex-direction: column;
+  margin-left: 820px;
+}
+.images {
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+  padding-bottom: 20px;
+  justify-content: center;
+}
+.box1 {
+  width: 330px;
+  height: 450px;
+}
+.box2 {
+  width: 330px;
+  height: 450px;
+}
+.box3 {
+  width: 330px;
+  height: 450px;
+}
+.box4 {
+  width: 330px;
+  height: 450px;
+}
+.box5 {
+  width: 330px;
+  height: 450px;
+}
+.box6 {
+  width: 330px;
+  height: 450px;
+}
+.page6 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.message {
+  margin-top: 60px;
+  width: 1000px;
+  height: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url(Rectangle\ 10.png);
+  background-repeat: no-repeat;
+}
+.avatars {
+  display: flex;
+  flex-direction: row;
+  gap: 40px;
+  align-items: center;
+}
+.page7 {
+  background-image: url(bg.png);
+  background-size: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.cen {
+  height: 220px;
+  background-image: url(Rectangle\ 10.png);
+  background-repeat: no-repeat;
+  background-size: 1100px 150px;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.cen p {
+  padding: 20px;
+  width: 1000px;
+  text-align: center;
+  font-family: sans-serif;
+  font-weight: 100;
+  line-height: 26px;
+  padding-left: 40px;
+  padding-right: 40px;
+  padding-bottom: 30px;
+}
+
+input {
+  border: none;
+  background-color: #f6f4ed56;
+  width: 500px;
+  height: 50px;
+}
+::placeholder {
+  color: rgba(0, 0, 0, 0.655);
+  padding: 20px;
+}
+.page7 {
+  margin-top: 110px;
+  padding: 60px;
+}
+footer {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  justify-content: center;
+  gap: 90px;
+  padding-bottom: 50px;
+}
+.oneside {
+  width: 350px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.icons {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.twoside {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.firsttrainer {
+  transition:
+    transform 0.3s,
+    box-shadow 0.3s;
+}
+
+.firsttrainer:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+.card {
+  transition: 0.3s;
+}
+.card:hover {
+  transform: translateX(10px);
+  box-shadow: 0 15px 25px rgba(0, 0, 0, 0.141);
+}
+.box1 img,
+.box2 img,
+.box3 img,
+.box4 img,
+.box5 img,
+.box6 img {
+  transition: 0.3s;
+}
+
+.box1 img:hover,
+.box2 img:hover,
+.box3 img:hover,
+.box4 img:hover,
+.box5 img:hover,
+.box6 img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 15px 25px rgba(0, 0, 0, 0.169);
+}
+.menu p {
+  transition: 0.3s;
+}
+
+.menu p:hover {
+  border-bottom: 2px solid blueviolet;
+  /* color: blueviolet; */
+  transform: scale(1.09);
+}
+button {
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
